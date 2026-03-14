@@ -61,7 +61,29 @@ Improved system security and access control.
 
 AI & Data-Driven Systems
 
-3️⃣ ExactFitResume – AI-Powered Resume Builder
+3️⃣ BNBComps – Short-Term Rental Analytics Platform
+
+Role: Full Stack Developer
+Tech Stack: Next.js, Node.js, MongoDB
+Domain: Data Analytics & Market Intelligence
+Overview
+A data-driven platform designed to analyze short-term rental market comparables with advanced filtering, property insights, and performance analytics.
+Key Features
+Advanced filtering engine (location, pricing, occupancy).
+Aggregated performance insights.
+Comparative property analytics dashboard.
+Data normalization and structured storage.
+Architecture Highlights
+Efficient query aggregation pipelines.
+Data indexing strategy for performance.
+Modular analytics computation layer.
+Scalable API structure for future AI integration.
+Impact
+Enabled data-driven decision making.
+Reduced manual comparative analysis effort.
+Improved filtering performance through query optimization.
+
+4️⃣ ExactFitResume – AI-Powered Resume Builder
 
 Role: Full Stack Developer
 Tech Stack: Next.js, TypeScript, Node.js, AI API Integration
@@ -84,28 +106,6 @@ Engineering Challenges Solved
 Ensured structured output formatting from AI responses.
 Handled latency and fallback responses gracefully.
 Designed schema for flexible yet standardized resume sections.
-
-4️⃣ BNBComps – Short-Term Rental Analytics Platform
-
-Role: Full Stack Developer
-Tech Stack: Next.js, Node.js, MongoDB
-Domain: Data Analytics & Market Intelligence
-Overview
-A data-driven platform designed to analyze short-term rental market comparables with advanced filtering, property insights, and performance analytics.
-Key Features
-Advanced filtering engine (location, pricing, occupancy).
-Aggregated performance insights.
-Comparative property analytics dashboard.
-Data normalization and structured storage.
-Architecture Highlights
-Efficient query aggregation pipelines.
-Data indexing strategy for performance.
-Modular analytics computation layer.
-Scalable API structure for future AI integration.
-Impact
-Enabled data-driven decision making.
-Reduced manual comparative analysis effort.
-Improved filtering performance through query optimization.
 
 ⚙️ Automation & Engineering Tools
 
